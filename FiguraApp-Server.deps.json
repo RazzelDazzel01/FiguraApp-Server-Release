@@ -11,6 +11,7 @@
         "dependencies": {
           "CommonFunctions.Lib": "1.0.0",
           "FiguraApp-Server.FoldersPaths": "1.0.0",
+          "FiguraApp.API": "1.0.0",
           "Logs.Lib": "1.0.0",
           "Microsoft.AspNetCore.OpenApi": "10.0.15",
           "MySqlConnector": "3.0.0"
@@ -65,6 +66,14 @@
           }
         }
       },
+      "FiguraApp.API/1.0.0": {
+        "runtime": {
+          "FiguraApp.API.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "Logs.Lib/1.0.0": {
         "dependencies": {
           "CommonFunctions.Lib": "1.0.0",
@@ -113,6 +122,11 @@
       "sha512": ""
     },
     "FiguraApp-Server.FoldersPaths/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FiguraApp.API/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
